@@ -87,5 +87,5 @@ sales.groupBy("product").agg(sum("amount").alias("total_sales")).show()
 
 # COMMAND ----------
 
-WindowFunctions 
-lag lead 
+# WindowFunctions 
+# lag lead 
